@@ -1,2 +1,5 @@
-# codeaibc-rehmankhalilullah1-salon-management-software
-Salon-Management-Software by Rehman Khalilullah
+# Salon-Management-Software
+
+Built by **Rehman Khalilullah** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/rehmankhalilullah1/salon-management-software/
